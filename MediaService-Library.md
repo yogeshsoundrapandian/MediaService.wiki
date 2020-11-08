@@ -30,12 +30,12 @@ ImageExtractor(Context , String , String)
 
 Audio, Video & Image class contains constructors which retrieves media based on arguments
 
-arg 1 -> Context -> pass activity context (eg: MainActivity.this)
-arg 2 -> folder name -> if you want to retrieve media from specific folder -> pass folder name as string else null
-arg 3 -> sort type -> if you want to retrieve & sort media -> pass below strings
-"DURATION" -> sorts audio, video list based on duration
-"DATE" -> sorts audio, video, image list based on date taken
-"SIZE" -> only for image, sorts image list based on image size.
+* arg 1 -> Context -> pass activity context (eg: MainActivity.this)
+* arg 2 -> folder name -> if you want to retrieve media from specific folder -> pass folder name as string else null
+* arg 3 -> sort type -> if you want to retrieve & sort media -> pass below strings
+<br>"DURATION" -> sorts audio, video list based on duration
+<br>"DATE" -> sorts audio, video, image list based on date taken
+<br>"SIZE" -> only for image, sorts image list based on image size.
 
 <b>_methods & return type_</b>
 
