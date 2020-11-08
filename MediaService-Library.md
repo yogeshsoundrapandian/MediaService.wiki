@@ -22,7 +22,7 @@ class VideoExtractor{} //for video
 class ImageExtractor{} //for image
 }
 
-_Class constructors_
+<b>_Class constructors_</b>
 
 AudioExtractor(Context , String , String)
 VideoExtractor(Context , String , String)
@@ -37,27 +37,28 @@ arg 3 -> sort type -> if you want to retrieve & sort media -> pass below strings
 "DATE" -> sorts audio, video, image list based on date taken
 "SIZE" -> only for image, sorts image list based on image size.
 
-_methods & return type_
+<b>_methods & return type_</b>
 
-_AudioExtractor :-_
+<b>_AudioExtractor :-_</b>
 
 * getAudioNameList() -> returns all audio names in String ArrayList
 * getAudioIdList() -> returns all audio index in Long ArrayList
 * getAudioUriList() -> returns all audio URI path's in Uri ArrayList
 
-_VideoExtractor :-_
+<b>_VideoExtractor :-_</b>
 
 * getVideoNameList() -> returns all video names in String ArrayList
 * getVideoIdList() -> returns all video index in Long ArrayList
 * getVideoUriList() -> returns all video URI path's in Uri ArrayList
 
-_ImageExtractor :-_
+<b>_ImageExtractor :-_</b>
 
 * getImageNameList() -> returns all image names in String ArrayList
 * getImageIdList() -> returns all image index in Long ArrayList
 * getImageUriList() -> returns all image URI path's in Uri ArrayList
 
-_Example -> How to retrive all audio lists_
+<b>_Example -> How to retrive all audio lists_</b>
 
-MediaService.AudioExtractor mAudio = new MediaService.AudioExtractor(this, null, null); <b>
+MediaService.AudioExtractor mAudio = new MediaService.AudioExtractor(this, null, null);
+
 ArrayList() mAudioList = mAudio.getAudioNameList();
