@@ -59,5 +59,5 @@ _ImageExtractor :-_
 
 _Example -> How to retrive all audio lists_
 
-MediaService.AudioExtractor mAudio = new MediaService.AudioExtractor(this, null, null);
+MediaService.AudioExtractor mAudio = new MediaService.AudioExtractor(this, null, null); <b>
 ArrayList() mAudioList = mAudio.getAudioNameList();
