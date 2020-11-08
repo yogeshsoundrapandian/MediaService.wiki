@@ -13,7 +13,8 @@ dependencies {
     implementation 'com.github.yogeshsoundrapandian:MediaService:v1.0.0’
 }
 
-----------------------------------------------
+***
+
 class MediaService
 {
 class AudioExtractor{} //for audio
@@ -40,21 +41,21 @@ _methods & return type_
 
 _AudioExtractor :-_
 
-getAudioNameList() -> returns all audio names in String ArrayList
-getAudioIdList() -> returns all audio index in Long ArrayList
-getAudioUriList() -> returns all audio URI path's in Uri ArrayList
+* getAudioNameList() -> returns all audio names in String ArrayList
+* getAudioIdList() -> returns all audio index in Long ArrayList
+* getAudioUriList() -> returns all audio URI path's in Uri ArrayList
 
 _VideoExtractor :-_
 
-getVideoNameList() -> returns all video names in String ArrayList
-getVideoIdList() -> returns all video index in Long ArrayList
-getVideoUriList() -> returns all video URI path's in Uri ArrayList
+* getVideoNameList() -> returns all video names in String ArrayList
+* getVideoIdList() -> returns all video index in Long ArrayList
+* getVideoUriList() -> returns all video URI path's in Uri ArrayList
 
 _ImageExtractor :-_
 
-getImageNameList() -> returns all image names in String ArrayList
-getImageIdList() -> returns all image index in Long ArrayList
-getImageUriList() -> returns all image URI path's in Uri ArrayList
+* getImageNameList() -> returns all image names in String ArrayList
+* getImageIdList() -> returns all image index in Long ArrayList
+* getImageUriList() -> returns all image URI path's in Uri ArrayList
 
 _Example -> How to retrive all audio lists_
 
