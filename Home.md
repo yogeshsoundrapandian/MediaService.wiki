@@ -1,35 +1,35 @@
 **Step 1. Add the JitPack repository to your build file**
-
-allprojects {
-   repositories {
-      ...
-      maven { url 'https://jitpack.io' }
-   }
-}
-
-**Step 2. Add the dependency**
-
-dependencies {
-    implementation 'com.github.yogeshsoundrapandian:MediaService:v1.0.0’
-}
+<br>
+allprojects {<br>
+   repositories {<br>
+      ...<br>
+      maven { url 'https://jitpack.io' }<br>
+   }<br>
+}<br>
+<br>
+**Step 2. Add the dependency**<br>
+<br>
+dependencies {<br>
+    implementation 'com.github.yogeshsoundrapandian:MediaService:v1.0.0’<br>
+}<br>
 
 ***
 
-class MediaService
-{
-class AudioExtractor{} //for audio
-class VideoExtractor{} //for video
-class ImageExtractor{} //for image
-}
-
-<b>_Class constructors_</b>
-
-AudioExtractor(Context , String , String)
-VideoExtractor(Context , String , String)
-ImageExtractor(Context , String , String)
-
-Audio, Video & Image class contains constructors which retrieves media based on arguments
-
+class MediaService<br>
+{<br>
+class AudioExtractor{} //for audio<br>
+class VideoExtractor{} //for video<br>
+class ImageExtractor{} //for image<br>
+}<br>
+<br>
+<b>_Class constructors_</b><br>
+<br>
+AudioExtractor(Context , String , String)<br>
+VideoExtractor(Context , String , String)<br>
+ImageExtractor(Context , String , String)<br>
+<br>
+Audio, Video & Image class contains constructors which retrieves media based on arguments<br>
+<br>
 * arg 1 -> Context -> pass activity context (eg: MainActivity.this)
 * arg 2 -> folder name -> if you want to retrieve media from specific folder -> pass folder name as string else null
 * arg 3 -> sort type -> if you want to retrieve & sort media -> pass below strings
